@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   build_number: 0
-  version: 1.33.0
+  version: "1.34.0"
 
 package:
   name: python-cudnn-frontend
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/NVIDIA/cudnn-frontend/archive/v${{ version }}.tar.gz
-  sha256: 135a2c56c91dc6b1eca6a75369a0c8c8a3747da95c099be31b4f2a9788f91ce6
+  sha256: d8a61517d3e25fa2938d15f61d542ffe35b2f8f94aec96ebf80b985b42602fbe
 
 build:
   number: ${{ build_number }}
